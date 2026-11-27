@@ -1,0 +1,11 @@
+[package]
+name = "holotype"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[dependencies]
+plotters = "0.3.7"
+
+[build-dependencies]
+cc = "1.11.2"
